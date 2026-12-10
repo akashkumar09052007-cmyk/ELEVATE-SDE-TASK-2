@@ -56,10 +56,10 @@ src/
 ## Screenshots
 Add screenshots to a `screenshots/` folder and link them here:
 
-![Home](screenshots/home.png)
-![Request Certificate](screenshots/request.png)
-![Track Application](screenshots/track.png)
-![Verify Certificate](screenshots/verify.png)
-![Admin Login](screenshots/admin-login.pg)
-![Admin Applications](screenshots/admin-applications.png)
-![Admin Certificates](screenshots/admin-certificates.png)
+![Home](home.png)
+![Request Certificate](request.png)
+![Track Application](track.png)
+![Verify Certificate](verify.png)
+![Admin Login](admin-login.pg)
+![Admin Applications](admin-applications.png)
+![Admin Certificates](admin-certificates.png)
